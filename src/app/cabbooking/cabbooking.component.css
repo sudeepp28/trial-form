@@ -1,0 +1,79 @@
+.cab-booking-form {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #f3f3f3;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.cab-booking-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.cab-booking-form input,
+.cab-booking-form select {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.time-select {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.time-select select {
+  flex: 1;
+}
+
+.cab-booking-form button {
+  width: 100%;
+  padding: 14px;
+  background-color: #25D366;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: background-color 0.3s ease;
+}
+
+.cab-booking-form button:hover {
+  background-color: #128C7E;
+}
+/* Style for date input (Chrome, Edge, Safari) */
+input[type="date"] {
+  appearance: none;
+  -webkit-appearance: none;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 12px;
+  font-size: 16px;
+  color: #333;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Hide the calendar icon in Firefox */
+input[type="date"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  filter: invert(0.4);
+}
+
+/* Optional: Add custom icon (using background-image) */
+input[type="date"] {
+  background-image: url('data:image/svg+xml,%3Csvg fill="gray" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"%3E%3Cpath d="M19 4h-1V2h-2v2H8V2H6v2H5a2.006 2.006 0 0 0-2 2v14a2.006 2.006 0 0 0 2 2h14a2.006 2.006 0 0 0 2-2V6a2.006 2.006 0 0 0-2-2Zm0 16H5V10h14Zm0-12H5V6h14Z"/%3E%3C/svg%3E');
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 20px 20px;
+}

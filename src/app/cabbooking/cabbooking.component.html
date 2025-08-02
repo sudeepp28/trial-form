@@ -1,0 +1,31 @@
+<div class="cab-booking-form">
+  <form (ngSubmit)="bookCab()" #cabForm="ngForm">
+    <h2>Book a Cab</h2>
+
+    <input type="text" name="name" [(ngModel)]="form.name" placeholder="Name" required />
+    <input type="email" name="email" [(ngModel)]="form.email" placeholder="Email" required />
+    <input type="text" name="whatsapp" [(ngModel)]="form.whatsapp" placeholder="WhatsApp Number" required />
+    <input type="text" name="pickup" [(ngModel)]="form.pickup" placeholder="Pickup Location" required />
+    <input type="text" name="drop" [(ngModel)]="form.drop" placeholder="Drop Location" required />
+    <input type="date" name="date" [(ngModel)]="form.date" required />
+
+    <div class="time-select">
+      <select [(ngModel)]="form.hour" name="hour" required>
+        <option value="" disabled selected>Hour</option>
+        <option *ngFor="let h of hours" [value]="h">{{ h }}</option>
+      </select>
+
+      <select [(ngModel)]="form.minute" name="minute" required>
+        <option value="" disabled selected>Min</option>
+        <option *ngFor="let m of minutes" [value]="m">{{ m }}</option>
+      </select>
+
+      <select [(ngModel)]="form.meridian" name="meridian" required>
+        <option value="AM">AM</option>
+        <option value="PM">PM</option>
+      </select>
+    </div>
+
+    <button type="submit">Book Cab</button>
+  </form>
+</div>
